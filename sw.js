@@ -1,5 +1,5 @@
 // Med Reviewers offline helper. Version changes on every deploy (build_gh.py).
-const V='mr-996d40fd2a1c', FONTS='mr-fonts', CORE=['./','manifest.webmanifest','icon-180.png','icon-512.png'];
+const V='mr-b2f090f251fe', FONTS='mr-fonts', CORE=['./','manifest.webmanifest','icon-180.png','icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil((async()=>{const c=await caches.open(V);
   await c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})));
   if(!self.registration.active)await self.skipWaiting();})())});
